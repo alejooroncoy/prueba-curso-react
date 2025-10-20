@@ -1,0 +1,30 @@
+.gallery-fortnite-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 32px 0;
+}
+
+.gallery-fortnite-img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(40, 41, 61, 0.14);
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 2px solid #eaeaea;
+  background: #fff;
+  cursor: pointer;
+}
+.gallery-fortnite-img:hover {
+  transform: scale(1.075) rotate(-0.5deg);
+  box-shadow: 0 8px 28px rgba(32, 32, 32, 0.16), 0 1.5px 5px rgba(30, 100, 255, 0.08);
+  border-color: #90cdf4;
+}
+
+.gallery-fortnite-container::-webkit-scrollbar {
+  display: none;
+}
+
